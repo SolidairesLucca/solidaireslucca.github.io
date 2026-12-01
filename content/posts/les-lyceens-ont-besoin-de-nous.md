@@ -12,7 +12,7 @@ Que vaut un pays dont la police en armure attaque ses jeunes ? Que vaut un pays 
 
 <!--more-->
 
-Cette situation est révoltante, la violence contre les enfants insoutenable. **Rejoignez-nous mardi 13 octobre** pour manifester aux côtés des lycéen·es.
+Cette situation est révoltante, la violence contre les enfants insoutenable. **Rejoignez-nous mardi 13 octobre 2026** pour manifester aux côtés des lycéen·es.
 -   **À paris : À 14h à place d’Italie ou à Hôtel de ville (il y a 2 mobilisations)**
 -   **À Nantes : À 10h au miroir d’eau**
 
