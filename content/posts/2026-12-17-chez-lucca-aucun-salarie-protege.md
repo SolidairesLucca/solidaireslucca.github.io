@@ -3,9 +3,13 @@ title: "Chez Lucca, aucun·e salarié·e n'est protégé·e"
 date: 2026-12-17T09:00:00+02:00
 ---
 
-#### **L’entretien de licenciement de lae délégué·e syndical·e de la section Solidaires Informatique de Lucca, et élu·e CSE, a eu lieu dans la matinée du 14 décembre, après 11 jours de mise à pied conservatoire injustifiée.**
+# Répression syndicale (partie 2)
+
+**L’entretien de licenciement de lae délégué·e syndical·e de la section Solidaires Informatique de Lucca, et élu·e CSE, a eu lieu dans la matinée du 14 décembre, après 11 jours de mise à pied conservatoire injustifiée.**
 
 La raison invoquée pour le licenciement serait “le manquement à l’obligation de prendre soin de la santé et de la sécurité des autres”, en pointant des désaccords qu’iel aurait formulés par le passé. Pourtant, aucun rappel à l’ordre n’a jamais été effectué en 3 ans. Mais surtout, l’entièreté des faits intervient après un an de signalements de sa part quant à la discrimination qu’iel subit et la dégradation grandissante de sa santé.
+
+<!--more-->
 
 La Direction a confirmé n’avoir déclenché aucune enquête suite à ces signalements, et ainsi avoir fermé les yeux sur **toute la violence psychologique** et la répression qu’elle lui a fait subir. Pour rappel, notre délégué·e a subit un accident du travail fin 2025, suivi de 4 mois d’arrêt maladie et d’un mi-temps thérapeutique, alors qu’iel accompagnait ses camarades syndiqué·es poussé·es à la porte par Lucca. Iel avait depuis longtemps signalé son mal-être au travail, sans réponse : voici comment, malgré son vernis de “good place to work”, Lucca traite réellement des violences au travail.
 
@@ -28,3 +32,27 @@ Le CSE a voté pour le licenciement de notre camarade le 14 décembre, à 9 voix
 - **L’acharnement de la direction à son encontre**, pour avoir exercé sa liberté d’expression et défendu l’intérêt des salarié·es de Lucca et le respect du droit du travail. 
 
 **À travers cette procédure, c’est notre section syndicale et la voix de 35 % des salarié’es que Lucca chercher à silencier.**
+
+---
+
+# People Review : l’opacité par défaut
+
+Lors du *All Hands Meeting* du 11 décembre, la Direction de Lucca a présenté le nouvel outil de People Review aux travailleur·euses. Cet outil a pour objectif de guider la prise de décision concernant la carrière d’un·e salarié·e, au travers de plusieurs dimensions :
+
+- **Performance** : atteinte des objectifs, compétences et attentes vis à vis de lae salarié·e
+- **Risque de départ** : probabilité que la·e salarié·e quitte l’entreprise
+- **Impact de départ** : conséquences du départ du salarié·e pour l’entreprise
+- **Potentiel d’évolution** : aptitude du salarié·e à progresser dans l’entreprise (management, expertise)
+
+Le “risque de départ”, “l’impact de départ” et “le potentiel d’évolution” **constituent pourtant des critères allant à l’encontre du** code du travail : l’évaluation d’un·e salarié·e doit s’effectuer sur des critères **précis, objectifs, vérifiables et pertinents au regard de la finalité observée** (articles L1121-1, L1222-2 et L1222-3 et jurisprudences nombreuses). Un·e salarié·e ne doit être évalué que sur le travail qu’iel réalise, et son évolution de carrière ne saurait être appréciée au regard de tels critères subjectifs et potentiellement discriminatoires. De plus, toutes ces décisions sont laissées à la discrétion du manager et des RH, la·e salarié·e n’ayant **pas de visibilité sur ces critères dans l’outil**, sinon par une “synthèse” effectuée par la·e manager.
+
+En mai 2026, l’outil a été présenté au CSE, qui a émis **un avis unanimement défavorable** concernant le test de l’outil en interne pour les People Review de juillet 2026 dans les BU Talent et RH. **Aucune enquête auprès des salarié·es évalué·es n’a été effectuée.** En août 2026, le CSE a été consulté sur l’outil, la direction présentant une **copie quasiment identique** à la précédente. Les élu·es Solidaires Informatique ont maintenu un avis défavorable.
+
+**Nous dénonçons :**
+
+- La mise en place, ou du moins l’officialisation, de **critères d’évaluation opaques, subjectifs et non vérifiables**. De tels critères peuvent **dissimuler des pratiques discriminatoires** et des variances importantes en fonction des services, BU et équipes ;
+- **Le non-respect du RGPD** dans le cadre du traitement des données des salarié·es, **qui doivent pouvoir accéder à l’intégralité des notes et commentaires** formulés lors de ces évaluations, contrairement à ce que la Direction affirme ;
+- La commercialisation d’un tel outil, qui **encourage la mise en place de méthodes néfastes** d’évaluation auprès de notre clientèle et leurs travailleur·euses ;
+- La mise du CSE devant le fait accompli, avec un outil déjà utilisé en interne avant toute consultation, **ce qui relève de l’entrave**. Les élu·es SI soulignent de plus le manque de temps laissé aux questions CSE pendant ces ateliers.
+
+Solidaires Informatique accompagnera tout·e salarié·e qui contesterait la validité de sa *People review*, ou qui exigerait la transmission de l’intégralité des données lae concernant.

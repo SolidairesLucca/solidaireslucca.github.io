@@ -3,7 +3,7 @@ title: "Lucca veut licencier la déléguée syndicale Solidaires Informatique !"
 date: 2026-12-10T09:00:00+02:00
 ---
 
-#### Répression syndicale !
+# Répression syndicale !
 
 Le 3 décembre, lae délégué·e syndical·e de la section Solidaires Informatique de Lucca, et élu·e CSE, **a été mis·e à pied à titre conservatoire** en vue d’un entretien de licenciement prévu le 14 décembre.
 
@@ -22,7 +22,7 @@ La section syndicale Solidaires Informatique Lucca se mobilise à l’unisson po
 
 ---
 
-#### La défense des salarié·es en ligne de mire
+# La défense des salarié·es en ligne de mire
 
 Pourquoi une telle répression ?
 Car nous soulevons des problèmes que la direction voudrait bien garder sous le tapis.
